@@ -22,6 +22,7 @@ void main() {
     // final bill divide in number of people
     double divideBill = finalBill / people;
 
+    // Bill Summary information
     IO.println();
     IO.println("--- Bill Summary ---");
     IO.println("Bill total:      $" + bill);
@@ -30,5 +31,10 @@ void main() {
     IO.println("Number of people: " + people);
     IO.println("Each person owns: $" + String.format("%.2f", divideBill));
 
-
+    // Integer Division Gotcha
+    int billAsInt = (int) finalBill;
+    int finalBillAsInt = billAsInt / people;
+    IO.println();
+    IO.println("--- Integer Division Gotcha ---");
+    IO.println("Bill as int:     " + finalBillAsInt + " (decimal part lost!)");
 }
